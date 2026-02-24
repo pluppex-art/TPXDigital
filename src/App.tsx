@@ -117,7 +117,7 @@ export default function App() {
             
             {/* Desktop Menu */}
             <div className="hidden md:flex items-center space-x-8">
-              <a href="#problema" className="text-sm font-medium hover:text-accent transition-colors">O Problema</a>
+              <a href="#problema" className="text-sm font-medium hover:text-accent transition-colors">Home</a>
               <a href="#servicos" className="text-sm font-medium hover:text-accent transition-colors">Serviços</a>
               <a href="#resultados" className="text-sm font-medium hover:text-accent transition-colors">Resultados</a>
               <a href="#sobre" className="text-sm font-medium hover:text-accent transition-colors">O Especialista</a>
